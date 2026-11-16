@@ -46,8 +46,9 @@ export async function gymReminderBuilt() {
 }
 
 // The in-app updater is for the sideloaded APK only.
+// Fork: off. Our APK is signed with our own key, so upstream's releases can never install over it.
 export async function selfUpdates() {
-  return (await getChannel()) === 'sideload'
+  return false
 }
 
 /** Whether the native (ML Kit) barcode scanner is in this build. The F-Droid build and openGym
