@@ -104,7 +104,7 @@ export const L = {
   layoutHomeFooter: 'Przytrzymaj uchwyt, żeby zmienić kolejność kart. Wbudowaną kartę masy ciała wyłączysz w Wygląd i Start.',
   layoutStatsFooter: 'Widoczność sekcji Statystyk+ i ich kolejność w obrębie części; kolejność części jest stała. Chipy włączają pojedyncze kafelki.',
   moveSection: name => `Przesuń: ${name}`,
-  todayTiles: { takeaway: 'Wniosek dnia', readiness: 'Readiness', mass: 'Tempo masy', bb: 'Body Battery', goal: 'Najbliższy cel', guard: 'Spadek siły', rateSignal: 'Sygnał tempa' },
+  todayTiles: { takeaway: 'Wniosek dnia', readiness: 'Readiness', mass: 'Tempo masy', bb: 'Body Battery', goal: 'Najbliższy cel', guard: 'Spadek siły', rateSignal: 'Sygnał tempa', fatigue: 'Zmęczenie mięśni' },
   energyTiles: { tdeeCard: 'TDEE', weight: 'Waga', protein: 'Białko' },
   numbersTiles: { tdee: 'TDEE', balAdapt: 'Bilans adapt.', balWatch: 'Bilans zegarek', protein: 'Białko', sleep: 'Sen', prs: 'Rekordy' },
   // Regeneracja (Etap 3)

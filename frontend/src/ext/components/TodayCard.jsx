@@ -8,6 +8,7 @@ import { freshnessLine } from '../lib/freshness.js'
 import { guardLine } from '../lib/guard.js'
 import { massRate } from '../lib/mass-rate.js'
 import { extOf } from '../state.js'
+import FatigueMap from './FatigueMap.jsx'
 
 // Home's "Dziś": ptv4's takeaway, today's Training Readiness, the 28-day mass rate, Body Battery and the nearest goal, plus the way
 // into Statystyki+. All from the sidecar except the sygnał tempa (local S); offline, signed out or no ptv4 → the card is not there.
@@ -31,6 +32,7 @@ export default function TodayCard({ tiles = {} }) {
     {tiles.takeaway !== false && <div className="small" style={{ marginBottom: 10 }}>{k.takeaway}</div>}
     {guard && <div className="small" style={{ marginBottom: 10, color: 'var(--red)', fontWeight: 600 }}>{guard}</div>}
     {signal && <div className="small" style={{ marginBottom: 10, color: 'var(--red)', fontWeight: 600 }}>{L.rateSignal[signal]}</div>}
+    {tiles.fatigue !== false && <FatigueMap S={S} />}
     <div className="tiles" style={{ marginBottom: 0 }}>
       {tiles.readiness !== false && <div className="tile" style={{ background: 'var(--surface-2)' }}>
         <div className="l">{L.readiness}</div>
