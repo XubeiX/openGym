@@ -32,7 +32,6 @@ export default function TodayCard({ tiles = {} }) {
     {tiles.takeaway !== false && <div className="small" style={{ marginBottom: 10 }}>{k.takeaway}</div>}
     {guard && <div className="small" style={{ marginBottom: 10, color: 'var(--red)', fontWeight: 600 }}>{guard}</div>}
     {signal && <div className="small" style={{ marginBottom: 10, color: 'var(--red)', fontWeight: 600 }}>{L.rateSignal[signal]}</div>}
-    {tiles.fatigue !== false && <FatigueMap S={S} />}
     <div className="tiles" style={{ marginBottom: 0 }}>
       {tiles.readiness !== false && <div className="tile" style={{ background: 'var(--surface-2)' }}>
         <div className="l">{L.readiness}</div>
@@ -55,6 +54,7 @@ export default function TodayCard({ tiles = {} }) {
         <div className="small muted">{goal.exercise}: {goal.goal}</div>
       </div>}
     </div>
+    {tiles.fatigue !== false && <FatigueMap S={S} />}
     <div className="small muted" style={{ marginTop: 8 }}>{L.byPtv4}</div>
   </div>
 }

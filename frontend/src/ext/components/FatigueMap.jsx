@@ -48,7 +48,7 @@ export default function FatigueMap({ S }) {
   }, [S.workouts, S.activities, S.activityRecovery, S.bodyweight, S.unit, Math.floor(now / 60000)]) // eslint-disable-line react-hooks/exhaustive-deps
   const value = sel ? (fatigue[sel] || 0) : 0
   const rec = sel ? fatigueRecoveryMs(value, sel) : {}
-  return <div data-today-fatigue style={{ marginBottom: 10 }}>
+  return <div data-today-fatigue style={{ marginTop: 10 }}>
     <BodyMap className="tappable hm-fatigue" load={fatigue} thresholds={FATIGUE_LEVELS} body={S.body} selected={sel} onMuscle={m => setSel(s => (s === m ? null : m))} />
     {sel ? <div className="fdetail" style={{ marginTop: 4 }}>
       <div className="fname"><b>{t(MUSCLE_NAME[sel])}</b></div>

@@ -22,6 +22,7 @@ describe('FatigueMap', () => {
     act(() => root.render(<FatigueMap S={S} />))
     const { load, onMuscle } = maps.at(-1)
     expect(load.chest).toBeGreaterThan(0.55)
+    expect(host.querySelector('.fbar')).toBeNull()
     act(() => onMuscle('chest'))
     expect(host.textContent).toContain(Math.round(Math.min(1, load.chest) * 100) + '%')
     expect(host.querySelector('.fdetail').textContent).toMatch(/Ready .*\(/)
