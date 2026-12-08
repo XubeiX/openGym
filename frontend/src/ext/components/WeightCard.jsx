@@ -54,7 +54,7 @@ export default function WeightCard() {
       </div>}
       <div style={{ marginTop: 10 }}><Segmented className="seg-range" value={avg} onChange={v => setExt({ weightAvg: v })}
         options={[{ value: 0, label: L.weighIns }, { value: 7, label: 'MA7' }, { value: 28, label: 'MA28' }]} /></div>
-      {points.length > 0 && <div className="chart" style={{ marginTop: 8 }}><LineChart points={points} h={130} unit={S.unit} goal={S.targetW} /></div>}
+      {points.length > 0 && <div className="chart" style={{ marginTop: 8 }}><LineChart points={points} h={130} unit={S.unit} goal={S.targetW} ariaLabel={L.weight + (avg ? ` · MA${avg}` : '')} /></div>}
       <button type="button" className="bw-rate small" onClick={() => nav('/settings/ext', { state: { find: L.corridorTitles.redukcja } })} aria-label={L.rateTitle}>
         <Icon name="chartLine" style={{ fontSize: 'var(--fs-footnote)' }} />
         <span className="bw-rate-t">{rate.enough ? L.rateLine(rate.perWeek, rate.pct, S.unit) : L.rateTooFew}</span>
